@@ -24,3 +24,15 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+select,
+input,
+textarea {
+  background-color: #111;
+  color: #fff;
+}
+
+option {
+  background-color: #111;
+  color: #fff;
+}
